@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #2d2d3a;
+}
+
+.game {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 28px 24px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.7rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  flex: 1;
+  background: #f1f1fb;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.stat .label {
+  display: block;
+  font-size: 0.75rem;
+  color: #777;
+}
+
+.stat .value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4b3fb5;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+input[type="number"] {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="number"]:focus {
+  border-color: #667eea;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #667eea;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #4b3fb5;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.message {
+  min-height: 28px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.message.low,
+.message.high {
+  color: #d9822b;
+}
+
+.message.win {
+  color: #2e9e5b;
+}
+
+.message.lose,
+.message.error {
+  color: #d64545;
+}
+
+.history {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.history h3 {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+#guessList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#guessList li {
+  background: #eceafd;
+  color: #4b3fb5;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.restart {
+  background: #2e9e5b;
+  width: 100%;
+}
+
+.restart:hover {
+  background: #24804a;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  color: #fff;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}

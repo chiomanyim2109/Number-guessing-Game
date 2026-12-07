@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <h1>🎯 Number Guessing Game</h1>
+    <p class="subtitle">I'm thinking of a number between 1 and 100. Can you guess it?</p>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="label">Attempts left</span>
+        <span id="attempts" class="value">10</span>
+      </div>
+      <div class="stat">
+        <span class="label">Best score</span>
+        <span id="best" class="value">–</span>
+      </div>
+    </div>
+
+    <div class="input-row">
+      <input type="number" id="guessInput" min="1" max="100" placeholder="Enter your guess" />
+      <button id="guessBtn">Guess</button>
+    </div>
+
+    <p id="message" class="message" aria-live="polite">Make your first guess!</p>
+
+    <div class="history">
+      <h3>Your guesses</h3>
+      <ul id="guessList"></ul>
+    </div>
+
+    <button id="restartBtn" class="restart hidden">Play Again</button>
+  </main>
+
+  <footer>
+    <p>Developed by <strong>OLUFEMI BOLUWATIFE IFEOLUWA</strong> (240404010067)</p>
+    <p>Virtual Programming Environment &mdash; Group 6</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
